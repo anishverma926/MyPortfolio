@@ -35,7 +35,7 @@ const About = () => {
 
   const education = [
     {
-      degree: "Bachelor of Engineering",
+      degree: "Bachelor of Technology",
       field: "Electronics and Communication Engineering",
       institution: "NIT Bhopal",
       year: "2022-2026",
